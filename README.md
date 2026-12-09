@@ -9,9 +9,13 @@
 
 ## Dashboard Preview
 
-![Supply Chain Overview](Screenshots/01_Supply_Chain_Overview.png)
+### Page 1 — Supply Chain Overview
 
-![Operations and Supplier Performance](Screenshots/02_Operations_Supplier_Performance.png)
+![Supply Chain Overview](Screenshots/Supply_Chain_Overview.png)
+
+### Page 2 — Operations and Supplier Performance
+
+![Operations and Supplier Performance](Screenshots/Operations_Supplier_Performance.png)
 
 ## 1. Business Problem
 
